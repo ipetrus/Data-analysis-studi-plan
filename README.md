@@ -1,0 +1,2 @@
+# Activitats de repàs per anàlisi de dades
+Les activitats d'aquest repositori estan organitzades en notebooks de Jupyter i cobreixen diversos temes relacionats amb la manipulació i anàlisi de dades utilitzant Python i biblioteques com pandas.
